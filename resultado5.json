@@ -1,0 +1,10 @@
+[
+  {
+    "_id": {
+      "$oid": "69179e8c42071109ec16f4f1"
+    },
+    "titulo": "Shrek",
+    "año": 2001,
+    "genero": "Comedia"
+  }
+]
